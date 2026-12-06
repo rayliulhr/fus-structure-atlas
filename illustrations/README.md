@@ -31,3 +31,9 @@ The script downloads [6SNJ](https://files.rcsb.org/download/6SNJ.cif), [4BS2](ht
 [The rendering code](views.py) retains protein and nucleic acid polymers and removes hydrogens, solvent and other nonpolymer components. It applies PyMOL's automatic orientation, then turns the view about x, y and z in that order. These choices make the RNA and protein visible together. The starting rotations in degrees are (18, 158, -18) for 6SNJ, (-20, 15, 12) for 4BS2 and (10, 174, 18) for 5MPG. The four file suffixes 0, 1, 2 and 3 correspond to additional y rotations of 0°, 90°, 180° and 270°.
 
 Each view is ray-traced with an orthographic camera on a transparent 1450 × 1450 pixel canvas. The script checks for clipping, crops to visible pixels and applies one common reduction factor per entry to fit all four views within 1080 × 900 pixels. Pillow uses Lanczos resampling and writes WebP at quality 91, method 5. The pictures are independent renderings of public coordinates. AI assistance was used for coding and documentation.
+
+## Compare the FUS fold and surface
+
+[paired_views.py](paired_views.py) shows model 1 of [PDB 6SNJ](https://www.rcsb.org/structure/6SNJ) twice. The blue FUS RNA recognition motif switches from a ribbon to a molecular surface. The gold U1 RNA stem loop, camera, scale and crop stay fixed so you can compare the same part of the complex in both images.
+
+From this directory, use the environment above and run `.venv/bin/python paired_views.py --strict`. The script checks the 6SNJ coordinates against [coordinates.sha256](coordinates.sha256) and writes `generated/fus-fold.webp` and `generated/fus-surface.webp`. Add `--offline` to reuse a cached `generated/6SNJ.cif`. The strict check compares both files with the reference hashes in the script. If rendering varies across systems, omit `--strict` to report both hashes for comparison.
