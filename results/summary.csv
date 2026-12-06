@@ -1,0 +1,4 @@
+protein,entries,entries_with_coordinates,largest_single_chain,any_mapping,accession,scenario,length,cutoff,observed,at_or_above,both,observed_below,above_or_equal_unobserved,neither
+FUS,23,23,131,526,P35637,primary,526,70,304,122,122,182,0,222
+TDP-43,44,44,168,414,Q13148,primary,414,70,412,217,217,195,0,2
+hnRNPA1,73,73,195,320,P09651,primary,372,70,268,181,181,87,0,104
