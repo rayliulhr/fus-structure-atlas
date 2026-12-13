@@ -1,0 +1,34 @@
+{
+  "pdb": "6SNJ",
+  "chain": "B",
+  "author_start": 91,
+  "author_end": 118,
+  "models": 18,
+  "pdb_sha256": "c57dd09cc60749cb4712b5d78ab2ba7dcbc36e023d02a710178c0607d6628021",
+  "source": "Neurosnap Inc. (2022), RNAfold | ViennaRNA",
+  "source_url": "https://neurosnap.ai/service/RNAfold%20%7C%20ViennaRNA",
+  "terms": "https://neurosnap.ai/terms",
+  "context": "RNA fragment alone, academic use",
+  "sequence": "GGGAUUUCCCCAAAUGUGGGAAACUCCC",
+  "dot_bracket": "(((((((((((....).)))))).))))",
+  "mfe_kcal_mol": -12.5,
+  "mfe_frequency": 0.582025,
+  "fields": [
+    "i_1based",
+    "j_1based",
+    "pair_probability"
+  ],
+  "pairs": [
+    [1, 28, 0.957116],
+    [2, 27, 0.980018],
+    [3, 26, 0.980113],
+    [4, 25, 0.966032],
+    [5, 23, 0.915907],
+    [6, 22, 0.956352],
+    [7, 21, 0.96555],
+    [8, 20, 0.950911],
+    [9, 19, 0.933288],
+    [10, 18, 0.914654],
+    [11, 16, 0.654378]
+  ]
+}

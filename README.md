@@ -8,6 +8,12 @@ This independent, AI-assisted analysis compares human FUS, TDP-43 and hnRNPA1 us
 
 ![Green bars mark observed PDB positions. The orange line shows AlphaFold confidence along each protein. Many observed positions score below 70.](results/atlas.svg)
 
+## Where do predictions diverge?
+
+In the isolated U1 RNA fragment, RNAfold predicts a C101–G106 pair. In the FUS-bound structure, the two central nitrogen atoms are over 20 Å apart. A second comparison follows 1,312 positions in three proteins to ask how often low AlphaFold confidence and a high disorder score point to different places.
+
+[See the two analyses, data, tests and reuse terms](prediction-context/) · [Explore the figures](https://hongruiliu.org/ai.html#prediction-context)
+
 ## What overlaps?
 
 Each denominator is the full canonical human protein. An observed position has coordinates in at least one mapped experimental PDB chain. AlphaFold's pLDDT is a local confidence score from 0 to 100. We use 70 as a descriptive cutoff and keep the continuous score for every position.
@@ -83,3 +89,5 @@ Both network scripts accept `--cache DIRECTORY`. Use a new directory for each re
 - AlphaFold DB models [AF-P35637-F1](https://alphafold.ebi.ac.uk/entry/P35637), [AF-Q13148-F1](https://alphafold.ebi.ac.uk/entry/Q13148) and [AF-P09651-F1](https://alphafold.ebi.ac.uk/entry/P09651) are provided by Google DeepMind and EMBL-EBI. AlphaFold data © 2021 DeepMind Technologies Limited, distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [database terms](https://alphafold.ebi.ac.uk/assets/License-Disclaimer.pdf), [Jumper and colleagues](https://doi.org/10.1038/s41586-021-03819-2) and [Varadi and colleagues](https://doi.org/10.1093/nar/gkad1011). The original scores were extracted, joined to experimental coverage, thresholded, summarized and replotted here.
 
 These source terms apply to their respective data. The data providers have not endorsed this analysis.
+
+The MIT license applies to original software. [Prediction data and derived figures](prediction-context/) from Neurosnap retain their [source terms](https://neurosnap.ai/terms), including academic-use and attribution requirements.

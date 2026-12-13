@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 482" role="img" aria-labelledby="title">
+<title id="title">U1 base distances and discordant flags in three human proteins</title>
+<rect width="1000" height="482" rx="22" fill="#f5f8fa"/>
+<path d="M500 32V450" stroke="#c7d6dd"/>
+<g font-family="Arial,sans-serif">
+<text x="32" y="43" font-size="17" font-weight="700" fill="#076f65" text-anchor="start">01    U1 RNA   /   6SNJ</text>
+<text x="32" y="80" font-size="26" font-weight="700" fill="#102e42" text-anchor="start">One pair lies far apart</text>
+<text x="32" y="110" font-size="17" font-weight="400" fill="#465e70" text-anchor="start">N1 to N3 distance across 18 bound models</text>
+<path d="M168 130V402" stroke="#d8e3e8"/>
+<text x="168" y="426" font-size="15" font-weight="400" fill="#465e70" text-anchor="middle">0</text>
+<path d="M228 130V402" stroke="#d8e3e8"/>
+<text x="228" y="426" font-size="15" font-weight="400" fill="#465e70" text-anchor="middle">5</text>
+<path d="M288 130V402" stroke="#d8e3e8"/>
+<text x="288" y="426" font-size="15" font-weight="400" fill="#465e70" text-anchor="middle">10</text>
+<path d="M348 130V402" stroke="#d8e3e8"/>
+<text x="348" y="426" font-size="15" font-weight="400" fill="#465e70" text-anchor="middle">15</text>
+<path d="M408 130V402" stroke="#d8e3e8"/>
+<text x="408" y="426" font-size="15" font-weight="400" fill="#465e70" text-anchor="middle">20</text>
+<text x="451" y="426" font-size="16" font-weight="400" fill="#465e70" text-anchor="start">Å</text>
+<text x="32" y="151" font-size="16" font-weight="600" fill="#076f65" text-anchor="start">G91 · C118</text>
+<path d="M203.326 146H203.684" stroke="#076f65" stroke-width="8" stroke-linecap="round"/>
+<text x="32" y="175" font-size="16" font-weight="600" fill="#076f65" text-anchor="start">G92 · C117</text>
+<path d="M202.928 170H203.272" stroke="#076f65" stroke-width="8" stroke-linecap="round"/>
+<text x="32" y="199" font-size="16" font-weight="600" fill="#076f65" text-anchor="start">G93 · C116</text>
+<path d="M203.312 194H203.568" stroke="#076f65" stroke-width="8" stroke-linecap="round"/>
+<text x="32" y="223" font-size="16" font-weight="600" fill="#076f65" text-anchor="start">A94 · U115</text>
+<path d="M202.577 218H202.858" stroke="#076f65" stroke-width="8" stroke-linecap="round"/>
+<text x="32" y="247" font-size="16" font-weight="600" fill="#076f65" text-anchor="start">U95 · A113</text>
+<path d="M206.748 242H207.179" stroke="#076f65" stroke-width="8" stroke-linecap="round"/>
+<text x="32" y="271" font-size="16" font-weight="600" fill="#076f65" text-anchor="start">U96 · A112</text>
+<path d="M202.622 266H203.880" stroke="#076f65" stroke-width="8" stroke-linecap="round"/>
+<text x="32" y="295" font-size="16" font-weight="600" fill="#076f65" text-anchor="start">U97 · A111</text>
+<path d="M202.286 290H203.170" stroke="#076f65" stroke-width="8" stroke-linecap="round"/>
+<text x="32" y="319" font-size="16" font-weight="600" fill="#076f65" text-anchor="start">C98 · G110</text>
+<path d="M202.772 314H203.786" stroke="#076f65" stroke-width="8" stroke-linecap="round"/>
+<text x="32" y="343" font-size="16" font-weight="600" fill="#076f65" text-anchor="start">C99 · G109</text>
+<path d="M202.226 338H203.662" stroke="#076f65" stroke-width="8" stroke-linecap="round"/>
+<text x="32" y="367" font-size="16" font-weight="600" fill="#076f65" text-anchor="start">C100 · G108</text>
+<path d="M202.604 362H203.987" stroke="#076f65" stroke-width="8" stroke-linecap="round"/>
+<text x="32" y="391" font-size="16" font-weight="600" fill="#9d4915" text-anchor="start">C101 · G106</text>
+<path d="M416.422 386H438.667" stroke="#9d4915" stroke-width="8" stroke-linecap="round"/>
+<text x="32" y="459" font-size="16" font-weight="400" fill="#465e70" text-anchor="start">Lines show ranges. Short ranges appear as dots.</text>
+<text x="530" y="43" font-size="17" font-weight="700" fill="#076f65" text-anchor="start">02    AlphaFold DB   /   DR-BERT</text>
+<text x="530" y="80" font-size="26" font-weight="700" fill="#102e42" text-anchor="start">The cutoff changes the ranking</text>
+<text x="530" y="110" font-size="17" font-weight="400" fill="#465e70" text-anchor="start">Fraction with exactly one flag, DR-BERT &gt; 0.5</text>
+<text x="530" y="148" font-size="17" font-weight="700" fill="#102e42" text-anchor="start">pLDDT &lt; 70</text>
+<text x="530" y="186" font-size="17" font-weight="500" fill="#102e42" text-anchor="start">FUS</text>
+<rect x="637" y="175" width="240.000" height="12" rx="6" fill="#dfe8ed"/>
+<rect x="637" y="175" width="37.050" height="12" rx="6" fill="#076f65"/>
+<text x="966" y="186" font-size="17" font-weight="600" fill="#076f65" text-anchor="end">2.47%</text>
+<text x="530" y="222" font-size="17" font-weight="500" fill="#102e42" text-anchor="start">TDP-43</text>
+<rect x="637" y="211" width="240.000" height="12" rx="6" fill="#dfe8ed"/>
+<rect x="637" y="211" width="213.750" height="12" rx="6" fill="#425aa2"/>
+<text x="966" y="222" font-size="17" font-weight="600" fill="#425aa2" text-anchor="end">14.25%</text>
+<text x="530" y="258" font-size="17" font-weight="500" fill="#102e42" text-anchor="start">hnRNPA1</text>
+<rect x="637" y="247" width="240.000" height="12" rx="6" fill="#dfe8ed"/>
+<rect x="637" y="247" width="28.200" height="12" rx="6" fill="#465e70"/>
+<text x="966" y="258" font-size="17" font-weight="600" fill="#465e70" text-anchor="end">1.88%</text>
+<text x="530" y="304" font-size="17" font-weight="700" fill="#102e42" text-anchor="start">pLDDT &lt; 50</text>
+<text x="530" y="342" font-size="17" font-weight="500" fill="#102e42" text-anchor="start">FUS</text>
+<rect x="637" y="331" width="240.000" height="12" rx="6" fill="#dfe8ed"/>
+<rect x="637" y="331" width="151.200" height="12" rx="6" fill="#076f65"/>
+<text x="966" y="342" font-size="17" font-weight="600" fill="#076f65" text-anchor="end">10.08%</text>
+<text x="530" y="378" font-size="17" font-weight="500" fill="#102e42" text-anchor="start">TDP-43</text>
+<rect x="637" y="367" width="240.000" height="12" rx="6" fill="#dfe8ed"/>
+<rect x="637" y="367" width="144.900" height="12" rx="6" fill="#425aa2"/>
+<text x="966" y="378" font-size="17" font-weight="600" fill="#425aa2" text-anchor="end">9.66%</text>
+<text x="530" y="414" font-size="17" font-weight="500" fill="#102e42" text-anchor="start">hnRNPA1</text>
+<rect x="637" y="403" width="240.000" height="12" rx="6" fill="#dfe8ed"/>
+<rect x="637" y="403" width="84.750" height="12" rx="6" fill="#465e70"/>
+<text x="966" y="414" font-size="17" font-weight="600" fill="#465e70" text-anchor="end">5.65%</text>
+<text x="530" y="459" font-size="16" font-weight="400" fill="#465e70" text-anchor="start">The denominator is each full protein sequence.</text>
+</g></svg>

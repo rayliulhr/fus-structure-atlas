@@ -1,0 +1,4 @@
+protein,n,plddt_lt,dr_gt,low_plddt_only,high_dr_only,both,neither,discordant,discordant_pct,gin_positions,discordant_in_gin
+FUS,526,70,0.5,4,9,400,113,13,2.47,439,13
+TDP-43,414,70,0.5,58,1,139,216,59,14.25,86,4
+hnRNPA1,372,70,0.5,2,5,189,176,7,1.88,130,5
